@@ -13,7 +13,8 @@ Here some interesting discussions archived for posterity:
 
 ### Planners references
 
-- [[Refs form the AIPLAN coursera course|AIPLAN refs]]
+- [[Refs from the AIPLAN coursera course|AIPLAN refs]]
+- [[Planners list from the AIPLAN coursera course|AIPLAN list]]
 
 
 
