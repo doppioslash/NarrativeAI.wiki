@@ -11,6 +11,9 @@ Here some interesting discussions archived for posterity:
 
 - [discussion logs: 24th Nov 2015](https://github.com/doppioslash/NarrativeAI/wiki/Modal-Logic-discussion-logs)
 
-### Planners
+### Planners references
+
+- [Refs form the AIPLAN coursera course]()
+
 
 
