@@ -9,4 +9,8 @@ Here some interesting discussions archived for posterity:
 
 ### Modal Logic
 
+- [discussion logs: 24th Nov 2015](https://github.com/doppioslash/NarrativeAI/wiki/Modal-Logic-discussion-logs)
+
 ### Planners
+
+
