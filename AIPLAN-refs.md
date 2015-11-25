@@ -83,4 +83,3 @@ Week 2 Feature: Nilsson, Nils J. (1984) Shakey the Robot, Technical Note 323, SR
 * Artificial Intelligence: Agent Behaviour [http://bookboon.com/en/textbooks/it-programming/artificial-intelligence-agent-behaviour-i]
 * Artificial Intelligence: Exercises I [http://bookboon.com/en/textbooks/it-programming/artificial-intelligence-exercises-i]
 * Artificial Intelligence: Exercises II [http://bookboon.com/en/textbooks/it-programming/artificial-intelligence-exercises-ii]
-## Categories
