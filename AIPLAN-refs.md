@@ -2,7 +2,6 @@ from [https://share.coursera.org/wiki/index.php/AIPLAN:Readings](https://share.c
 
 ***
 
-[[Category:Artificial Intelligence Planning|read]]
 ## Course Text Books
 
 The course can be augmented using readings from two text books, but these are not required for the course: 
