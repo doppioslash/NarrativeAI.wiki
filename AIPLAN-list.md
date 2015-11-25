@@ -52,7 +52,7 @@ from [https://share.coursera.org/wiki/index.php/AIPLAN:Planners](https://share.c
 * [http://www4.ncsu.edu/~stamant/planning-resources.html Rob St. Amant Planning Resources]
 * [http://www-cs-students.stanford.edu/~pdoyle/quail/notes/pdoyle/planning.html Patrick Doyle's Stanford CS 1997 AI Planning Resources]
 
-# Planners and Resources Suggested by Class Participants
+# Planners and Resources Suggested by AIPLAN Class Participants
 
 * [http://code.google.com/p/itsimple/ itSIMPLE: CASE tool for construction of real and complex planning domains in UML (supports PDDL and Petri Nets)]
 * [http://amis.mff.cuni.cz/PDDLEditor/ PDDL Studio]
